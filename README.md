@@ -103,9 +103,10 @@ Project success can be evaluated using the following criteria:
 - Consistent responses in Arabic and English.
 - Successful execution and testing of the software service.
 
+
 ## Repository Structure
 
-
+```text
 Wasel/
 │
 ├── README.md
@@ -114,3 +115,4 @@ Wasel/
 ├── Day2.ipynb
 ├── Day3.ipynb
 └── Day4.ipynb
+```
