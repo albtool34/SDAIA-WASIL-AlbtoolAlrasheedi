@@ -118,13 +118,13 @@ Wasel/
 ```
 
 
+
 ## Training Program Attribution
 
 This project was developed as part of a five-day, on-site training program (24 training hours) for developers, delivered by SDAIA Academy through Athka.
 
 **Session:** December 2026
 
-**Training Provider:** SDAIA Academy
+**Training Provider:** [@SDAIAAcademy](https://github.com/SDAIAAcademy)
 
-**Training Provider:** [@SDAIA Academy](https://github.com/SDAIA)
-
+**Training Platform:** Athka
