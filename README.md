@@ -126,5 +126,5 @@ This project was developed as part of a five-day, on-site training program (24 t
 
 **Training Provider:** SDAIA Academy
 
-**Training Program Reference:** [SDAIA Academy on GitHub]
+**Training Program Reference:** SDAIA Academy on GitHub.
 
