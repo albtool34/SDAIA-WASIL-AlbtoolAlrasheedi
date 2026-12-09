@@ -1,4 +1,4 @@
- **Project Overview**
+ ## Project Overview
 
 Wasel is a digital AI assistant designed to handle passenger inquiries for the fictional transportation authority "Darb" in both Arabic and English.
 It helps passengers check trip statuses, understand fare and refund policies, and submit complaints through an interactive conversational experience
@@ -12,7 +12,8 @@ It helps passengers check trip statuses, understand fare and refund policies, an
 - Added missing information handling to ensure reliable responses.
 - Built a runnable software service that can be tested locally.
   
-**Problem Statement**
+
+ ## Problem Statement
 
 Passengers often need to contact customer support to obtain information about their trips, understand fare and refund policies, or report issues.
 
@@ -20,7 +21,7 @@ Handling these inquiries manually can increase response times and create additio
 
 Wasel aims to simplify this process by providing automated, accessible, and consistent responses.
 
-**Business and User Value**
+ ## Business and User Value
 
 Wasel provides value to both passengers and the transportation authority:
 
@@ -29,7 +30,9 @@ Wasel provides value to both passengers and the transportation authority:
 - Provides consistent information based on documented policies.
 - Supports both Arabic and English.
 - Simplifies the complaint registration process.
-- **Service Scope**
+
+- 
+   ## Service Scope**
 
 Wasel supports the following services:
 
@@ -39,9 +42,11 @@ Wasel supports the following services:
 - Complaint ticket creation.
 - Requesting missing information when necessary.
 - Directing passengers to the appropriate support channel when information cannot be verified.
-**How Does Wasel Work?**
 
-**Wasel follows a conversational workflow:**
+
+ ## How Does Wasel Work?
+
+ ## Wasel follows a conversational workflow:
 
 1. The passenger submits a question in Arabic or English.
 2. The assistant identifies the passenger's intent.
