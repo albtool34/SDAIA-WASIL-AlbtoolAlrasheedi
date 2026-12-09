@@ -32,7 +32,7 @@ Wasel provides value to both passengers and the transportation authority:
 - Simplifies the complaint registration process.
 
 - 
-   ## Service Scope**
+   ## Service Scope
 
 Wasel supports the following services:
 
