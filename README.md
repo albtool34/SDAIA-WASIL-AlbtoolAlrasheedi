@@ -116,3 +116,15 @@ Wasel/
 ├── Day3.ipynb
 └── Day4.ipynb
 ```
+
+
+## Training Program Attribution
+
+This project was developed as part of a five-day, on-site training program (24 training hours) for developers, delivered by SDAIA Academy through Athka.
+
+**Session:** December 2026
+
+**Training Provider:** SDAIA Academy
+
+**Training Program Reference:** [SDAIA Academy on GitHub]
+
