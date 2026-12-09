@@ -45,6 +45,14 @@ Wasel supports the following services:
 
 
  ## How Does Wasel Work?
+ Wasel follows a conversational workflow:
+
+1. The passenger submits a question in Arabic or English.
+2. The assistant identifies the passenger's intent.
+3. It retrieves relevant information from the available synthetic trip data or policy documents.
+4. It processes the request and generates an appropriate response.
+5. If a complaint is requested, it checks whether the required information is available before creating a ticket.
+6. If information is missing or a policy cannot be verified, it asks for clarification or directs the passenger to the appropriate support channel.
 
  ## Wasel follows a conversational workflow:
 
