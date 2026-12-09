@@ -104,5 +104,12 @@ Project success can be evaluated using the following criteria:
 - Successful execution and testing of the software service.
 
 ## Repository Structure
-
+Wasel/
+│
+├── README.md
+│
+├── Day1.ipynb
+├── Day2.ipynb
+├── Day3.ipynb
+└── Day4.ipynb
 
