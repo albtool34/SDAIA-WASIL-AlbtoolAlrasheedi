@@ -62,3 +62,20 @@ Wasel supports the following services:
 4. It processes the request and generates an appropriate response.
 5. If a complaint is requested, it checks whether the required information is available before creating a ticket.
 6. If information is missing or a policy cannot be verified, it asks for clarification or directs the passenger to the appropriate support channel.
+
+   ## Project Development Phases
+
+The project is developed over four days as part of the "Building AI Agent Systems" course, based on the AE-203 course labs.
+
+The development process follows the course labs and progressively builds the assistant's capabilities.
+
+##  How Is Project Success Measured?
+
+Project success can be evaluated using the following criteria:
+
+- Accuracy of trip status responses.
+- Correct interpretation of fare and refund policies.
+- Successful complaint ticket creation when requirements are met.
+- Proper handling of missing or insufficient information.
+- Consistent responses in Arabic and English.
+- Successful execution and testing of the software service.
